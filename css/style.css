@@ -28,9 +28,12 @@ header a {
   padding: 10px 20px;
 }
 
+.menu {
+  display: none;
+}
 
 .keyvisual {
-  height: 400px;
+  height: 800px;
   background-image: url("../images/keyvisual/keyvisual.jpg");
   background-size: cover;
   background-position: center;
@@ -40,8 +43,246 @@ header a {
   align-items: center;
 }
 
+.keyvisual-text {
+  text-align: center;
+}
+
 .keyvisual h1 {
-  color: #fff;
-  font-size: 36px;
+  font-size: 60px;
+  color: #6ea3e6;
+  margin-bottom: 20px;
+}
+
+.keyvisual p {
+  font-size: 32px;
+  color: white;
   font-weight: bold;
+}
+
+.news {
+  background: #d7e4ef;
+  padding-top: 40px;
+}
+
+.news-inner {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.news img {
+  width: 320px;
+}
+
+.news-text {
+  flex: 1;
+}
+
+.news h2 {
+  text-align: center;
+  font-size: 42px;
+  letter-spacing: 8px;
+  margin-bottom: 30px;
+}
+
+.news p {
+  line-height: 1.6;
+}
+
+.skills {
+  padding: 80px 0;
+  text-align: center;
+}
+
+.skills h2 {
+  margin-bottom: 50px;
+  font-size: 50px;
+  letter-spacing: 8px;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: center;
+}
+
+.skill-item {
+  width: 250px;
+}
+
+.skill-item img {
+  width: 180px;
+  margin-bottom: 20px;
+}
+
+.plan {
+  background: #bdcddb;
+  padding: 80px 0;
+}
+
+.plan h2 {
+  text-align: center;
+  font-size: 48px;
+  letter-spacing: 10px;
+  margin-bottom: 50px;
+}
+
+.plan-table {
+  overflow-x: auto;
+}
+
+.plan table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.plan th,
+.plan td {
+  border: 1px solid #fff;
+  padding: 20px;
+  text-align: center;
+}
+
+/* 一番上 */
+.plan tr:first-child {
+  background: #6ea3e6;
+}
+
+/* 一番上の文字 */
+.plan tr:first-child th {
+  color: #000;
+}
+
+/* 奇数行 */
+.plan tr:nth-child(odd) {
+  background: #f7f7f7;
+}
+
+/* 偶数行 */
+.plan tr:nth-child(even) {
+  background: #dfeaf4;
+}
+
+.sns {
+  padding: 180px 0;
+  background: #dfeaf4;
+}
+
+.sns-list {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+}
+
+
+
+.sns-list i {
+  color: #8c8c8c;
+  font-size: 42px;
+}
+
+footer {
+  border-top: 1px solid #d9d9d9;
+  background: #dcdcdc;
+  padding:20px 0;
+}
+
+footer p {
+  text-align: right;
+  font-size: 12px;
+  color: #8c8c8c;
+}
+
+@media screen and (max-width: 1000px) {
+
+  .inner {
+    width: 97%;
+  }
+
+  .keyvisual h1 {
+    font-size: 50px;
+  }
+
+  .keyvisual p {
+    font-size: 28px;
+  }
+
+  .news-inner {
+    flex-direction: column;
+  }
+
+  .skills-list {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .skill-item {
+    width: 300px;
+  }
+
+}
+
+
+@media screen and (max-width: 670px) {
+
+  .contact {
+    display: none;
+  }
+
+  .menu {
+    display: block;
+    font-size: 30px;
+    color: #8c8c8c;
+  }
+
+  .keyvisual {
+    height: 300px;
+  }
+
+  .keyvisual h1 {
+    font-size: 22px;
+    margin-bottom: 10px;
+  }
+
+  .keyvisual p {
+    font-size: 16px;
+  }
+
+  .news img {
+    width: 180px;
+  }
+
+  .news h2,
+  .skills h2,
+  .plan h2 {
+    font-size: 28px;
+    letter-spacing: 8px;
+  }
+
+  .news p {
+    font-size: 10px;
+    text-align: center;
+  }
+
+  .skill-item {
+    width: 200px;
+  }
+
+  .skill-item img {
+    width: 200px;
+  }
+
+  .plan th,
+  .plan td {
+    padding: 10px 5px;
+    font-size: 10px;
+  }
+
+  .sns-list {
+    flex-direction: column;
+    align-items: center;
+    gap: 60px;
+  }
+
 }
