@@ -1,46 +1,73 @@
 @charset "utf-8";
 
+/* =========================
+共通
+========================= */
+
 .inner {
   width: 1100px;
   margin: 0 auto;
 }
 
+.news h2,
+.skills h2,
+.plan h2 {
+  font-size: 40px;
+  letter-spacing: 10px;
+  text-align: center;
+}
+
+/* =========================
+header
+========================= */
+
 header {
-  height: 80px;
+  background-color: #fff;
 }
 
-header nav {
+.header-nav {
   display: flex;
-  justify-content: space-between;
   align-items: center;
-  height: 80px;
+  justify-content: space-between;
+  padding: 15px 0;
 }
 
-.logo {
-  font-size: 24px;
-  font-weight: bold;
+.header-nav > i {
+  color: #777;
 }
 
-header a {
-  background-color: #6ea3e6;
+.contact {
+  padding: 15px 20px;
   color: #fff;
+  background-color: #6ba7eb;
   text-decoration: none;
-  padding: 10px 20px;
+  transition: color 0.3s;
+}
+
+.contact:hover {
+  color: #333;
 }
 
 .menu {
   display: none;
+  padding: 0;
+  border: none;
+  color: #777;
+  background-color: transparent;
+  font-size: 30px;
+  cursor: pointer;
 }
 
-.keyvisual {
-  height: 800px;
-  background-image: url("../images/keyvisual/keyvisual.jpg");
-  background-size: cover;
-  background-position: center;
+/* =========================
+keyvisual
+========================= */
 
-  display: flex;
-  justify-content: center;
-  align-items: center;
+.keyvisual {
+  padding: 400px 0;
+  background-image: url("../images/keyvisual/keyvisual.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
 }
 
 .keyvisual-text {
@@ -48,241 +75,316 @@ header a {
 }
 
 .keyvisual h1 {
-  font-size: 60px;
-  color: #6ea3e6;
-  margin-bottom: 20px;
+  margin-bottom: 30px;
+  color: #6ba7eb;
+  font-size: 65px;
+  font-weight: 700;
 }
 
 .keyvisual p {
-  font-size: 32px;
-  color: white;
-  font-weight: bold;
+  color: #fff;
+  font-size: 40px;
+  font-weight: 700;
 }
 
+/* =========================
+NEWS
+========================= */
+
 .news {
-  background: #d7e4ef;
-  padding-top: 40px;
+  padding-top: 50px;
+  background-color: #e3f2fd;
 }
 
 .news-inner {
   display: flex;
-  align-items: center;
-  gap: 60px;
+  align-items: flex-start;
 }
 
-.news img {
-  width: 320px;
+.news-image {
+  width: 40%;
+  text-align: center;
+}
+
+.news-image img {
+  width: 250px;
 }
 
 .news-text {
-  flex: 1;
+  width: 60%;
 }
 
 .news h2 {
-  text-align: center;
-  font-size: 42px;
-  letter-spacing: 8px;
-  margin-bottom: 30px;
+  margin-top: 20px;
+  margin-bottom: 35px;
 }
 
-.news p {
-  line-height: 1.6;
+.news-text p {
+  font-size: 15px;
+  line-height: 18px;
+  word-break: break-all;
 }
+
+/* =========================
+SKILLSじゅんばんOK 
+========================= */
 
 .skills {
-  padding: 80px 0;
-  text-align: center;
+  padding-top: 50px;
+  background-color: #fff;
 }
 
 .skills h2 {
   margin-bottom: 50px;
-  font-size: 50px;
-  letter-spacing: 8px;
 }
 
 .skills-list {
   display: flex;
   flex-wrap: wrap;
-  gap: 40px;
-  justify-content: center;
 }
 
 .skill-item {
-  width: 250px;
+  width: 300px;
+  margin-right: 100px;
+  margin-bottom: 100px;
+}
+
+.skill-item:nth-child(3n) {
+  margin-right: 0;
+}
+
+.skill-item a {
+  display: block;
+  opacity: 0.7;
+  transition: opacity 0.3s;
+}
+
+.skill-item a:hover {
+  opacity: 1;
 }
 
 .skill-item img {
-  width: 180px;
-  margin-bottom: 20px;
+  display: block;
+  width: 300px;
+  height: 300px;
 }
 
+/* =========================
+PLAN
+========================= */
+
 .plan {
-  background: #bdcddb;
-  padding: 80px 0;
+  padding: 50px 0;
+  background-color: #d0dfea;
 }
 
 .plan h2 {
-  text-align: center;
-  font-size: 48px;
-  letter-spacing: 10px;
   margin-bottom: 50px;
 }
 
 .plan-table {
-  overflow-x: auto;
-}
-
-.plan table {
   width: 100%;
   border-collapse: collapse;
 }
 
-.plan th,
-.plan td {
-  border: 1px solid #fff;
-  padding: 20px;
+.plan-table thead th {
+  padding: 10px;
+  border-left: 2px solid #fff;
+  background-color: #6ba7eb;
+  font-size: 16px;
+  line-height: 26px;
   text-align: center;
 }
 
-/* 一番上 */
-.plan tr:first-child {
-  background: #6ea3e6;
+.plan-table thead th:first-child {
+  border-left: none;
 }
 
-/* 一番上の文字 */
-.plan tr:first-child th {
-  color: #000;
+.plan-table tbody th {
+  padding: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  line-height: 26px;
+  text-align: center;
 }
 
-/* 奇数行 */
-.plan tr:nth-child(odd) {
-  background: #f7f7f7;
+.plan-table tbody td {
+  padding: 10px;
+  font-size: 16px;
+  line-height: 26px;
+  text-align: center;
 }
 
-/* 偶数行 */
-.plan tr:nth-child(even) {
-  background: #dfeaf4;
+.plan-table tbody tr:nth-child(odd) {
+  background-color: #f9f9f9;
 }
+
+.plan-table tbody tr:nth-child(even) {
+  background-color: #e0efff;
+}
+
+/* =========================
+SNSここ後で確認
+========================= */
 
 .sns {
-  padding: 180px 0;
-  background: #dfeaf4;
+  padding: 200px 0;
+  background-color: #e3f2fd;
 }
 
 .sns-list {
   display: flex;
   justify-content: center;
-  gap: 80px;
 }
 
+.sns-list li {
+  width: 185px;
+  overflow: hidden;
+  text-align: center;
+}
 
-
-.sns-list i {
+.sns-list a {
+  display: block;
+  padding: 25px 0;
   color: #8c8c8c;
-  font-size: 42px;
+  font-size: 40px;
+  text-decoration: none;
+  transition: background-color 0.5s;
 }
+
+.sns-list a:hover {
+  background-color: #fff;
+}
+
+/* =========================
+footer
+========================= */
 
 footer {
-  border-top: 1px solid #d9d9d9;
-  background: #dcdcdc;
-  padding:20px 0;
+  background-color: #cfd8dc;
 }
 
 footer p {
+  padding: 25px 0;
+  font-size: 13px;
+  letter-spacing: 0.5px;
   text-align: right;
-  font-size: 12px;
-  color: #8c8c8c;
 }
 
-@media screen and (max-width: 1000px) {
+/* =========================
+TAB
+max-width: 1199px仕様書
+========================= */
 
+@media screen and (max-width: 1199px) {
   .inner {
     width: 97%;
   }
 
-  .keyvisual h1 {
-    font-size: 50px;
+  .keyvisual {
+    padding: 250px 0;
   }
 
-  .keyvisual p {
-    font-size: 28px;
+  .news {
+    padding: 50px 0;
   }
 
   .news-inner {
-    flex-direction: column;
+    display: block;
+  }
+
+  .news-image,
+  .news-text {
+    width: 100%;
+  }
+
+  .news-image {
+    text-align: center;
   }
 
   .skills-list {
-    flex-direction: column;
-    align-items: center;
+    display: block;
   }
 
-  .skill-item {
-    width: 300px;
+  .skill-item,
+  .skill-item:nth-child(3n) {
+    margin-right: auto;
+    margin-bottom: 0;
+    margin-left: auto;
   }
 
+  .skill-item:nth-child(3n + 1):not(:first-child) {
+    margin-top: 80px;
+  }
 }
 
+/* =========================
+SP
+max-width: 767px仕様書
+========================= */
 
-@media screen and (max-width: 670px) {
-
+@media screen and (max-width: 767px) {
   .contact {
     display: none;
   }
 
   .menu {
     display: block;
-    font-size: 30px;
-    color: #8c8c8c;
   }
 
   .keyvisual {
-    height: 300px;
+    padding: 200px 0;
   }
 
   .keyvisual h1 {
-    font-size: 22px;
-    margin-bottom: 10px;
+    font-size: 40px;
   }
 
   .keyvisual p {
-    font-size: 16px;
+    font-size: 30px;
   }
 
-  .news img {
-    width: 180px;
+  .news-image,
+  .news-text {
+    width: 100%;
   }
 
-  .news h2,
-  .skills h2,
-  .plan h2 {
-    font-size: 28px;
-    letter-spacing: 8px;
+  /* TAB版の余白指定を解除 */
+  .skill-item:nth-child(3n + 1):not(:first-child) {
+    margin-top: 0;
   }
 
-  .news p {
-    font-size: 10px;
-    text-align: center;
+  /* SP版の指定どおり4・7・11枚目の前に余白 */
+  .skill-item:nth-child(4),
+  .skill-item:nth-child(7),
+  .skill-item:nth-child(11) {
+    margin-top: 80px;
   }
 
-  .skill-item {
-    width: 200px;
+  .plan-table th {
+    font-size: 14px;
+    line-height: 22px;
   }
 
-  .skill-item img {
-    width: 200px;
+  .plan-table td {
+    font-size: 12px;
   }
 
-  .plan th,
-  .plan td {
-    padding: 10px 5px;
-    font-size: 10px;
+  .sns {
+    padding: 50px 0;
   }
 
   .sns-list {
     flex-direction: column;
-    align-items: center;
-    gap: 60px;
+    padding-right: 15px;
+    padding-left: 15px;
   }
 
+  .sns-list li {
+    width: 100%;
+  }
+
+  .sns-list a {
+    padding: 50px 0;
+  }
 }
