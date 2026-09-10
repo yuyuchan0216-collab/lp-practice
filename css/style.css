@@ -126,7 +126,7 @@ NEWS
 }
 
 /* =========================
-SKILLSじゅんばんOK 
+SKILLS
 ========================= */
 
 .skills {
@@ -224,7 +224,7 @@ PLAN
 }
 
 /* =========================
-SNSここ後で確認
+SNS
 ========================= */
 
 .sns {
@@ -273,7 +273,7 @@ footer p {
 
 /* =========================
 TAB
-max-width: 1199px仕様書
+max-width: 1199px
 ========================= */
 
 @media screen and (max-width: 1199px) {
@@ -320,7 +320,7 @@ max-width: 1199px仕様書
 
 /* =========================
 SP
-max-width: 767px仕様書
+max-width: 767px
 ========================= */
 
 @media screen and (max-width: 767px) {
@@ -347,18 +347,6 @@ max-width: 767px仕様書
   .news-image,
   .news-text {
     width: 100%;
-  }
-
-  /* TAB版の余白指定を解除 */
-  .skill-item:nth-child(3n + 1):not(:first-child) {
-    margin-top: 0;
-  }
-
-  /* SP版の指定どおり4・7・11枚目の前に余白 */
-  .skill-item:nth-child(4),
-  .skill-item:nth-child(7),
-  .skill-item:nth-child(11) {
-    margin-top: 80px;
   }
 
   .plan-table th {
